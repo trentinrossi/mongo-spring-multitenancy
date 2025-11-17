@@ -40,7 +40,7 @@ public class UserService {
     }
 
     public User update(User obj) {
-        User newObj = findById(obj.getId());
+        var newObj = findById(obj.getId());
         updateData(newObj, obj);
         return repository.save(newObj);
     }
