@@ -77,12 +77,12 @@ public class Post implements Serializable {
     }
 
     public List<CommentDTO> getComments() {
-		return comments;
-	}
+        return comments;
+    }
 
-	public void setComments(List<CommentDTO> comments) {
-		this.comments = comments;
-	}
+    public void setComments(List<CommentDTO> comments) {
+        this.comments = comments;
+    }
 
     @Override
     public int hashCode() {
